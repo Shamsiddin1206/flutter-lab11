@@ -4,6 +4,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../cubit/products_cubit.dart';
 import '../widgets/message_view.dart';
 import '../widgets/product_tile.dart';
+import 'search_screen.dart';
 
 class ProductsScreen extends StatelessWidget {
   const ProductsScreen({super.key});
@@ -17,12 +18,7 @@ class ProductsScreen extends StatelessWidget {
           IconButton(
             tooltip: 'Search',
             icon: const Icon(Icons.search),
-            // Part 4: the search screen does not exist yet. In Part 5 replace this
-            // with: onPressed: () => SearchScreen.open(context),
-            // and add: import 'search_screen.dart';
-            onPressed: () => ScaffoldMessenger.of(context).showSnackBar(
-              const SnackBar(content: Text('Search comes in Part 5')),
-            ),
+            onPressed: () => SearchScreen.open(context),
           ),
         ],
       ),
